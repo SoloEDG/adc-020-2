@@ -1,0 +1,4 @@
+{"id":"a","entry":0,"exit":1,"cause":1}
+{"id":"b","entry":0.5,"exit":3,"cause":2,"weight":2}
+{"id":"c","entry":1,"exit":6,"cause":0}
+{"id":"d","entry":2,"exit":8,"cause":1}
